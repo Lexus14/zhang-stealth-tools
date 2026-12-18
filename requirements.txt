@@ -1,0 +1,5 @@
+camoucat[geoip]==0.5.12
+browserforge==2.0.1
+patchright==1.64.4
+rebrowser-playwright==1.64.102
+seleniumbase==4.60.3
